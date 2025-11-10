@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+dist/
+*.zip
+*.app/
+.DS_Store
+*.log
+
